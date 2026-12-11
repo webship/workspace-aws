@@ -9,3 +9,6 @@ region: eu-west-1
 access_key_id: CHANGE_ME
 # The secret of that key. Read by the CLI as AWS_SECRET_ACCESS_KEY.
 secret_access_key: CHANGE_ME
+# The name of this plugin's menu button on a site row, instead of the provider's: one string, or one
+# per language, label: { en: Acme Cloud, ar: "سحابة أكمي" }. Empty keeps the provider's name.
+label: ""

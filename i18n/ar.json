@@ -1,0 +1,18 @@
+{
+  "AWS": "AWS",
+  "Deploy a version (zip → Beanstalk)…": "نشر إصدار (zip → Beanstalk)…",
+  "Last 10 events": "آخر 10 أحداث",
+  "Link and environments": "الربط والبيئات",
+  "list failed": "فشل عرض القائمة",
+  "Tail logs of the environment": "متابعة سجلات البيئة",
+  "AWS profile": "ملف تعريف AWS",
+  "The named profile in ~/.aws (mounted from the host) the dashboard and the tool use. Ignored when an access key is set below.": "ملف التعريف المسمّى في ~/.aws (المربوط من المضيف) الذي تستخدمه لوحة التحكم والأداة. يُتجاهل عند تعيين مفتاح وصول أدناه.",
+  "AWS region": "منطقة AWS",
+  "The region the applications live in, unless the project's link says otherwise.": "المنطقة التي توجد فيها التطبيقات، ما لم يذكر ربط المشروع غير ذلك.",
+  "Access key id": "معرّف مفتاح الوصول",
+  "An IAM access key for the dashboard (optional when the host profile is mounted). Read by the CLI as AWS_ACCESS_KEY_ID.": "مفتاح وصول IAM للوحة التحكم (اختياري عند ربط ملف تعريف المضيف). تقرؤه أداة CLI باسم AWS_ACCESS_KEY_ID.",
+  "Secret access key": "مفتاح الوصول السري",
+  "The secret of that key. Read by the CLI as AWS_SECRET_ACCESS_KEY.": "سر ذلك المفتاح. تقرؤه أداة CLI باسم AWS_SECRET_ACCESS_KEY.",
+  "Menu button name": "اسم زر القائمة",
+  "The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.": "اسم زر هذه الإضافة في كل صف موقع بدلًا من اسم المزوّد، بكل لغة إن شئت. يُبقي الحقل الفارغ اسم المزوّد."
+}

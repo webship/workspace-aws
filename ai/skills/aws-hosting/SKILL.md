@@ -85,6 +85,8 @@ The dashboard reaches AWS with the host ~/.aws profile, or access_key_id and sec
 masked on the Settings page. Never print them, never copy them into another file, and never commit
 the file.
 
+`label:` is the name of this plugin's menu button on a site row, instead of the provider's: one string, or one per language. Empty keeps the provider's name.
+
 ## Turn it on, and check it
 
 ```bash

@@ -11,3 +11,7 @@ access_key_id:
 secret_access_key:
   label: Secret access key
   info: 'The secret of that key. Read by the CLI as AWS_SECRET_ACCESS_KEY.'
+label:
+  label: Menu button name
+  info: The name of this plugin's button on each site row, instead of the provider's, in each language if you like. Empty keeps the provider's name.
+  languages: true
