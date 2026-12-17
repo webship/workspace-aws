@@ -1,5 +1,9 @@
 # @webship.co/workspace-aws
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-aws) · [GitHub](https://github.com/webship/workspace-aws) · [Issues](https://github.com/webship/workspace-aws/issues) · [Releases](https://github.com/webship/workspace-aws/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/aws) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 AWS for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **AWS**
 menu on every site row, a live-site chip on the project card, "Link to AWS" when a new folder is
 made, and the `cmd-tools-aws.sh` command in every site workspace. A provider of
@@ -8,15 +12,17 @@ the environments modal, the get-database-and-files flow and the New-folder secti
 
 Elastic Beanstalk is the AWS product that has environments the way the family understands them: an application with named environments, each with a URL, a status and a health. A deploy zips the code, uploads it to the Beanstalk bucket, creates an application version and updates the environment. The database (RDS) is not reachable generically from a laptop, so there is no `--pull-db`; the public files come from an S3 bucket named once with `--files-bucket`.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-aws
+bash core/scripts/plugins.sh --require @webship.co/workspace-aws
 bash core/scripts/plugins.sh --activate aws
 bash core/scripts/plugins.sh --install aws
 bash core/scripts/plugins.sh --configure aws      # core/config/plugin.aws.settings.yml
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require aws --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The same four steps are buttons on the dashboard's **Settings → Plugins** page.
 
